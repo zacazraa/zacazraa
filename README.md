@@ -1,4 +1,4 @@
-# Zac Azra
+# Zachary Azra
 
 Economics senior at UNC, graduating May 2027.
 
